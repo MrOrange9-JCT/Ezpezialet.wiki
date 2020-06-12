@@ -1,4 +1,3 @@
-## Comandaments
 **La llista completa de comandamets del bot**<br></br>
 Els "<" o ">" no s'han de posar (parametres nessecaris) igualment amb els "[" o "]" (parametres opcionals)
 
