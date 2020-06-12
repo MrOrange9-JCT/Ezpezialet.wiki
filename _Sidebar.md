@@ -1,5 +1,0 @@
-**Comandaments**
-
-***
-
-**Widget**
