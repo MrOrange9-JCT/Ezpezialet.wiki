@@ -8,6 +8,8 @@ Els "<" o ">" no s'han de posar (parametres nessecaris) igualment amb els "[" o 
 `zz!f` - Pagar respectes<br></br>
 `zz!giveyouup` - La lletra de Never Gonna Give You Up, però canviant els "you" per el teu nom.<br></br>
 `zz!echo / say <missatge>` -  Repeteix el teu missatge.<br></br>
+`zz!gat` - Mostra una imatge d'un gat<br></br>
+`zz!gos` - Mostra una imatge d'un gos<br></br>
 
 ### Moderació
 `zz!clear <nombre de missates a borrar>` - **Requereix: Manage Messages** | Borrar "x" missatges a la vegada<br></br>
