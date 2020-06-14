@@ -28,6 +28,6 @@ Els "<" o ">" no s'han de posar (parametres nessecaris) igualment amb els "[" o 
 `zz!google <cerca>` - Cerca alguna cosa al google.<br></br>
 `zz!rannum / randomnumber <num1> <num2>` - Nombre aleatori entre num1 i num2.<br></br>
 `zz!ui / infousuari [usuari]` - Mostra informació sobre un usuari. (Si no es posa un usuari, mostra informació teva)<br></br>
-`zz!placa <etiqueta> | <missatge> | [estils-extra]` - **Important: S'ha de posar `|` per separar els parametres** | Genera una placa, ideal per a GitHub (Clicar a l’imatge i **Abrir Original**) [Guía d’estils extra aquí](https://shields.io) (Baixar una mica, no incluir `?`
+`zz!placa <etiqueta> | <missatge> | [estils-extra]` - **Important: S'ha de posar `|` per separar els parametres** | Genera una placa, ideal per a GitHub (Clicar a l’imatge i **Abrir Original**) [Guía d’estils extra aquí](https://shields.io) (Baixar una mica, no incluir `?`)<br></br>
 `zz!embed <títol> | <descripció> | <color> | [mostrarautor] | [mostrardata]` - **Important: S'ha de posar `|` per separar els parametres** | Genera un missatge embed, ideal per a servidors. Per fer una nova línia s'ha de posar \n | Llista de colors disponibles [**AQUÍ**](https://gist.github.com/Soheab/d9cf3f40e34037cfa544f464fc7d919e#file-discord-colour-md) Markdown: [**AQUÍ**](https://docs.discord.club/embedg/reference/markdown)<br></br>
 
