@@ -26,6 +26,7 @@ Els "<" o ">" no s'han de posar (parametres nessecaris) igualment amb els "[" o 
 `zz!qr <text>` - Genera un codi QR a partir del text intruduït<br></br>
 `zz!morsificar <text>` - Tradueix el text intruduït a codi morse.<br></br>
 `zz!google <cerca>` - Cerca alguna cosa al google.<br></br>
+`zz!si-no` - El bot envia el `<missatge>` i agrega les reaccions de un tick i una creu.<br></br>
 `zz!rannum / randomnumber <num1> <num2>` - Nombre aleatori entre num1 i num2.<br></br>
 `zz!ui / infousuari [usuari]` - Mostra informació sobre un usuari. (Si no es posa un usuari, mostra informació teva)<br></br>
 `zz!placa <etiqueta> | <missatge> | [estils-extra]` -<br></br>
