@@ -29,6 +29,7 @@ Els "<" o ">" no s'han de posar (parametres nessecaris) igualment amb els "[" o 
 `zz!si-no` - El bot envia el `<missatge>` i agrega les reaccions de un tick i una creu.<br></br>
 `zz!rannum / randomnumber <num1> <num2>` - Nombre aleatori entre num1 i num2.<br></br>
 `zz!ui / infousuari [usuari]` - Mostra informació sobre un usuari. (Si no es posa un usuari, mostra informació teva)<br></br>
+`zz!email <email> | <tema> | <cos>` - **Important: S'ha de posar `|` per separar els parametres** | Envia un correu electònic a el email proporcionat com a `ezpezialet@gmail.com`.<br></br>
 `zz!placa <etiqueta> | <missatge> | [estils-extra]` -<br></br>
 `zz!embed <títol> | <descripció> | <color> | [mostrarautor] | [mostrardata]` - **Important: S'ha de posar `|` per separar els parametres** | Genera un missatge embed, ideal per a servidors. Per fer una nova línia s'ha de posar \n | Llista de colors disponibles [**AQUÍ**](https://gist.github.com/Soheab/d9cf3f40e34037cfa544f464fc7d919e#file-discord-colour-md) Markdown: [**AQUÍ**](https://docs.discord.club/embedg/reference/markdown)<br></br>
 
