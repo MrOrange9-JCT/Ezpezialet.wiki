@@ -16,6 +16,7 @@ Els "<" o ">" no s'han de posar (parametres nessecaris) igualment amb els "[" o 
 `zz!warn <@persona> [raó]` - **Requereix: Kick Members** | El bot envia un missatge privat d'avís a la persona mencionada<br></br>
 `zz!kick <@persona> [raó]` - **Requereix: Kick Members** | El bot expulsa del servidor a la persona mencionada<br></br>
 `zz!ban <@persona> [raó]` - **Requereix: Kick Members** | El bot baneja del servidor a la persona mencionada<br></br>
+`zz!unban nom#????` - **Requereix: Ban Members** | El bot desbaneja del servidor a la persona escrita.
 
 ### Bot
 `zz!ping` - T'envia la latencia del bot.<br></br>
@@ -32,4 +33,5 @@ Els "<" o ">" no s'han de posar (parametres nessecaris) igualment amb els "[" o 
 `zz!email <email> | <tema> | <cos>` - **Important: S'ha de posar `|` per separar els parametres** | Envia un correu electònic a el email proporcionat com a `ezpezialet@gmail.com`.<br></br>
 `zz!placa <etiqueta> | <missatge> | [estils-extra]` -<br></br>
 `zz!embed <títol> | <descripció> | <color> | [mostrarautor] | [mostrardata]` - **Important: S'ha de posar `|` per separar els parametres** | Genera un missatge embed, ideal per a servidors. Per fer una nova línia s'ha de posar \n | Llista de colors disponibles [**AQUÍ**](https://gist.github.com/Soheab/d9cf3f40e34037cfa544f464fc7d919e#file-discord-colour-md) Markdown: [**AQUÍ**](https://docs.discord.club/embedg/reference/markdown)<br></br>
+
 
