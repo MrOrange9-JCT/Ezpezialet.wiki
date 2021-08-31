@@ -19,19 +19,20 @@ Els "<" o ">" no s'han de posar (parametres nessecaris) igualment amb els "[" o 
 `zz!unban nom#????` - **Requereix: Ban Members** | El bot desbaneja del servidor a la persona escrita.
 
 ### Bot
-`zz!ping` - T'envia la latencia del bot.<br></br>
+`/ping` - T'envia la latencia del bot.<br></br>
 `zz!developer` - Estàs interesat en programar el bot?<br></br>
 `zz!info` - Mostra informació sobre el bot<br></br>
 
 ### Utilitat
+`/minecraft <ip_adress>` - Mostra l'estat del servidor de minecraft de la ip proporcionada<br></br>
 `zz!qr <text>` - Genera un codi QR a partir del text intruduït<br></br>
-`zz!morsificar <text>` - Tradueix el text intruduït a codi morse.<br></br>
-`zz!google <cerca>` - Cerca alguna cosa al google.<br></br>
+`/morsificar <text>` - Tradueix el text intruduït a codi morse<br></br>
+`zz!google <cerca>` - Cerca alguna cosa al google<br></br>
 `zz!si-no` - El bot envia el `<missatge>` i agrega les reaccions de un tick i una creu.<br></br>
 `zz!rannum / randomnumber <num1> <num2>` - Nombre aleatori entre num1 i num2.<br></br>
 `zz!ui / infousuari [usuari]` - Mostra informació sobre un usuari. (Si no es posa un usuari, mostra informació teva)<br></br>
 `zz!email <email> | <tema> | <cos>` - **Important: S'ha de posar `|` per separar els parametres** | Envia un correu electònic a el email proporcionat com a `ezpezialet@gmail.com`.<br></br>
-`zz!placa <etiqueta> | <missatge> | [estils-extra]` -<br></br>
-`zz!embed <títol> | <descripció> | <color> | [mostrarautor] | [mostrardata]` - **Important: S'ha de posar `|` per separar els parametres** | Genera un missatge embed, ideal per a servidors. Per fer una nova línia s'ha de posar \n | Llista de colors disponibles [**AQUÍ**](https://gist.github.com/Soheab/d9cf3f40e34037cfa544f464fc7d919e#file-discord-colour-md) Markdown: [**AQUÍ**](https://docs.discord.club/embedg/reference/markdown)<br></br>
+`/placa <etiqueta> <missatge> <color>` - Genera una placa, ideal per a GitHub. (Clicar a l’imatge i **Abrir Original**) El color s'ha d'introduïr en HEX o en anglès (red, orange, green...)<br></br>
+`/embed <títol> <descripció> <color> <mostrardata> <mostrarautor>` - Genera un missatge embed, ideal per a servidors. El color s'ha d'introduïr en HEX. Per a `mostrardata` i `mostrarautor` s'ha de posar si/no.\n**Estils:** (negreta, cursiva...): [Clic Aquí](https://docs.discord.club/embedg/reference/markdown)<br></br>
 
 
