@@ -1,4 +1,5 @@
-**La llista completa de comandamets del bot**<br></br>
+**La llista de comandamets del bot**<br></br>
+Pot ser que no estiguin tots els comandaments, per a una llista completa fes: `zz!help`
 Els "<" o ">" no s'han de posar (parametres nessecaris) igualment amb els "[" o "]" (parametres opcionals)
 
 ### Diversió
